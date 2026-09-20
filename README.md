@@ -1,5 +1,9 @@
 <img src="assets/banner.svg" width="100%" alt="Ümran Meryem Karabakal — Computer Vision, Autonomous Systems, Embedded Systems" />
 
+# Ümran Meryem Karabakal
+
+Electrical and Electronics Engineering student at Istanbul Medeniyet University, Istanbul, Türkiye. I work on computer vision, ROS-based autonomous systems and embedded systems.
+
 ## About me
 
 <table>
@@ -46,7 +50,7 @@ const struct engineer umran = {
 <summary>Türkçe</summary>
 <br />
 
-İstanbul Medeniyet Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Bilgisayarlı görü, ROS tabanlı otonom sistemler ve İHA teknolojileri üzerine çalışıyorum; derin öğrenme, gömülü sistemler ve robot algoritmalarıyla gerçek zamanlı uygulamalar geliştiriyorum.
+Ben Ümran Meryem Karabakal, İstanbul Medeniyet Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Bilgisayarlı görü, ROS tabanlı otonom sistemler ve İHA teknolojileri üzerine çalışıyorum; derin öğrenme, gömülü sistemler ve robot algoritmalarıyla gerçek zamanlı uygulamalar geliştiriyorum.
 
 - **TÜBİTAK 1505 (lisans bursiyeri):** İşbirlikçi Otonom Kara ve Hava Robotları ile Kablosuz Erişim Noktası Yerleştirme ve Doğrulama. AP yerleşim optimizasyon algoritmalarını karşılaştırma, test arayüzü ve ESP32 cihazlarla yer istasyonu arasında ACK, CRC ve yeniden gönderim içeren haberleşme protokolü.
 - **GSM tabanlı kazazede konumlandırma:** İHA'lara yerleştirilen NVIDIA Jetson + SDR birimleriyle geçici GSM şebekesi kurup cep telefonlarını RSSI ile konumlandırma (devam ediyor).
